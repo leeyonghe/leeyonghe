@@ -23,6 +23,40 @@
 Posts published on [leeblog.store](https://leeblog.store), updated automatically.
 
 <!-- LEEBLOG:START -->
+총 **358편**의 글이 **19개 시리즈**로 연재되어 있습니다.  
+A total of **358 posts** across **19 series**.
+
+#### 최근 글 (Latest Posts)
+
+- 2026-12-16 · [Qwen3 소스 분석 14강](https://leeblog.store/post/360/)
+- 2026-12-16 · [LLM 파인튜닝 8강](https://leeblog.store/post/361/)
+- 2026-12-15 · [KLinux 배포판 만들기 12강](https://leeblog.store/post/359/)
+- 2026-12-15 · [KLinux 배포판 만들기 11강](https://leeblog.store/post/358/)
+- 2026-12-15 · [KLinux 배포판 만들기 10강](https://leeblog.store/post/357/)
+
+#### 시리즈 (Series)
+
+| 시리즈 (Series) | 글 수 (Posts) | 최근 글 (Latest) |
+| --- | :---: | --- |
+| [Qwen3 소스 분석](https://leeblog.store/category/qwen3-%EC%86%8C%EC%8A%A4-%EB%B6%84%EC%84%9D/) | 14 | [Qwen3 소스 분석 14강](https://leeblog.store/post/360/) (2026-12-16) |
+| [LLM 파인튜닝](https://leeblog.store/category/llm-%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/) | 8 | [LLM 파인튜닝 8강](https://leeblog.store/post/361/) (2026-12-16) |
+| [KLinux 배포판 만들기](https://leeblog.store/category/klinux-%EB%B0%B0%ED%8F%AC%ED%8C%90-%EB%A7%8C%EB%93%A4%EA%B8%B0/) | 12 | [KLinux 배포판 만들기 12강](https://leeblog.store/post/359/) (2026-12-15) |
+| [EVO-X2](https://leeblog.store/category/evo-x2/) | 10 | [EVO-X2 10강](https://leeblog.store/post/309/) (2026-12-10) |
+| [쿠버네티스](https://leeblog.store/category/%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4/) | 18 | [쿠버네티스 18강](https://leeblog.store/post/327/) (2026-12-06) |
+| [CISSP](https://leeblog.store/category/cissp/) | 34 | [CISSP 34강](https://leeblog.store/post/304/) (2026-12-02) |
+| [LangGraph](https://leeblog.store/category/langgraph/) | 12 | [LangGraph 12강](https://leeblog.store/post/258/) (2026-08-02) |
+| [LiteLLM](https://leeblog.store/category/litellm/) | 12 | [LiteLLM 12강](https://leeblog.store/post/246/) (2026-07-29) |
+| [전기기사](https://leeblog.store/category/%EC%A0%84%EA%B8%B0%EA%B8%B0%EC%82%AC/) | 20 | [전기기사 20강](https://leeblog.store/post/217/) (2026-07-20) |
+| [PMP 자격증](https://leeblog.store/category/pmp-%EC%9E%90%EA%B2%A9%EC%A6%9D/) | 17 | [PMP 자격증 17강](https://leeblog.store/post/234/) (2026-07-19) |
+| [Databricks 데이터 엔지니어](https://leeblog.store/category/databricks-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4/) | 16 | [Databricks 데이터 엔지니어 16강](https://leeblog.store/post/197/) (2026-07-16) |
+| [Zadara Cloud](https://leeblog.store/category/zadara-cloud/) | 12 | [Zadara Cloud 사용법 11강](https://leeblog.store/post/180/) (2026-07-10) |
+| [네트워크 구조 설계](https://leeblog.store/category/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EA%B5%AC%EC%A1%B0-%EC%84%A4%EA%B3%84/) | 22 | [네트워크 구조 설계 22강](https://leeblog.store/post/169/) (2026-07-08) |
+| [AWS Transit Gateway 심화](https://leeblog.store/category/aws-transit-gateway-%EC%8B%AC%ED%99%94/) | 6 | [AWS Transit Gateway 심화 6강](https://leeblog.store/post/147/) (2026-07-04) |
+| [네트워크 하드웨어](https://leeblog.store/category/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%ED%95%98%EB%93%9C%EC%9B%A8%EC%96%B4/) | 30 | [네트워크 강의 30강](https://leeblog.store/post/141/) (2026-06-25) |
+| [수학 (이과)](https://leeblog.store/category/%EC%88%98%ED%95%99-%EC%9D%B4%EA%B3%BC/) | 35 | [수학 강의 35강](https://leeblog.store/post/111/) (2026-06-20) |
+| [AWS](https://leeblog.store/category/aws/) | 22 | [AWS 클라우드 따라잡기 22장](https://leeblog.store/post/76/) (2026-06-04) |
+| [CCNP](https://leeblog.store/category/ccnp/) | 22 | [CCNP Enterprise 따라잡기 22장](https://leeblog.store/post/52/) (2026-01-31) |
+| [CCNA](https://leeblog.store/category/ccna/) | 34 | [CCNA 200–301 따라잡기 34장](https://leeblog.store/post/30/) (2025-09-30) |
 <!-- LEEBLOG:END -->
 
 ---
