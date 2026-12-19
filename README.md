@@ -1,6 +1,7 @@
 # 👋 Hi~~! I'm David Lee.
 
 - Blog
+   * **leeblog.store (메인 블로그)** : https://leeblog.store
    * AI : https://leeyonghe.github.io/ai-blog
    * Quant : https://leeyonghe.github.io/quant-blog
    * Infra : https://leeyonghe.github.io/infra-blog
@@ -8,12 +9,23 @@
    * English : https://leeyonghe.github.io/eng-blog
    * Math : https://leeyonghe.github.io/math-blog
    
+- [블로그 연재 (Blog Series)](#블로그-연재-blog-series)
 - [최근소식 (Recent News)](#최근소식-recent-news)
 - [소개 (About Me)](#소개-about-me)
 - [주요 플랫폼 개발 소개 (Platform Development Overview)](#주요-플랫폼-개발-소개-platform-development-overview)
 - [Projects and Achievements](#projects-and-achievements)
 - [Languages and Skills](#languages-and-skills)
 - [Others](#others)
+
+### 블로그 연재 (Blog Series)
+
+[leeblog.store](https://leeblog.store)에 연재 중인 글 목록입니다. 새 글이 올라오면 자동으로 갱신됩니다.  
+Posts published on [leeblog.store](https://leeblog.store), updated automatically.
+
+<!-- LEEBLOG:START -->
+<!-- LEEBLOG:END -->
+
+---
 
 ### 최근소식 (Recent News)
 
