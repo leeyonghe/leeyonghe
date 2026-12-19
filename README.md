@@ -57,35 +57,34 @@ A total of **358 posts** across **19 series**.
 
 ### 최근소식 (Recent News)
 
-@ VSCode + Copilot 활용 (Using VSCode Copilot)
+@ Claude, Codex를 이용한 생산성 향상 (Boosting Productivity with Claude and Codex)
 
-#### 개발 생산성 향상 (Enhanced Development Productivity)
-- **코드 작성 속도 증대**: Copilot의 AI 기반 코드 자동완성으로 기존 대비 40% 빠른 코딩이 가능하며, 반복적인 보일러플레이트 코드 작성 시간을 대폭 단축시켰습니다. <br/>
-    **Increased Coding Speed**: AI-powered code autocompletion enables 40% faster coding compared to traditional methods, significantly reducing time spent on repetitive boilerplate code.
+#### 에이전트 기반 개발 (Agent-Driven Development)
+- **Claude Code**: 터미널에서 코드베이스 전체를 읽고, 여러 파일을 한 번에 수정하고, 테스트·빌드·배포 명령까지 실행하는 에이전트로 사용합니다. 요구사항을 설명하면 분석 → 구현 → 검증까지 한 흐름으로 진행됩니다. <br/>
+    **Claude Code**: Used as a terminal agent that reads the whole codebase, edits multiple files at once, and runs test, build, and deploy commands. A described requirement goes from analysis to implementation to verification in one flow.
 
-- **반복 작업 자동화**: 일반적인 패턴의 코드 블록, CRUD 연산, API 엔드포인트 생성 등 반복적인 작업을 자동화하여 핵심 로직 개발에 집중할 수 있게 되었습니다. <br/>
-    **Task Automation**: Automates repetitive tasks such as common code patterns, CRUD operations, and API endpoint creation, allowing focus on core logic development.
+- **Codex**: 독립적인 작업을 병렬로 맡기고, 결과를 코드 리뷰처럼 검토해 반영합니다. 반복적인 리팩터링, 테스트 작성, 버그 수정에 특히 효과적입니다. <br/>
+    **Codex**: Delegates independent tasks in parallel and merges the results after reviewing them like a code review. Especially effective for repetitive refactoring, test writing, and bug fixes.
 
-#### 학습 및 기술 습득 (Learning and Skill Acquisition)
-- **새로운 기술 학습 가속화**: 새로운 프레임워크나 라이브러리 사용 시 Copilot이 베스트 프랙티스와 코드 예제를 제안하여 학습 곡선을 완만하게 만들어줍니다. <br/>
-    **Accelerated Technology Learning**: When working with new frameworks or libraries, Copilot suggests best practices and code examples, making the learning curve more manageable.
+#### 두 도구의 역할 분담 (Dividing the Work)
+- **설계와 판단은 Claude, 병렬 실행은 Codex**: 구조 설계, 원인 분석, 문서화처럼 맥락이 중요한 작업은 Claude로, 범위가 명확한 작업은 Codex로 나눠 처리합니다. <br/>
+    **Claude for design and judgment, Codex for parallel execution**: Context-heavy work such as architecture, root-cause analysis, and documentation goes to Claude; well-scoped tasks go to Codex.
 
-- **코드 품질 향상**: 제안되는 코드 패턴을 통해 더 나은 코딩 관습과 최적화된 알고리즘을 학습할 수 있었습니다. <br/>
-    **Improved Code Quality**: Learn better coding practices and optimized algorithms through suggested code patterns.
+- **교차 검증**: 한 도구가 만든 변경을 다른 도구로 리뷰하게 해, 놓친 버그나 보안 문제를 한 번 더 걸러냅니다. <br/>
+    **Cross-Review**: Changes made by one tool are reviewed by the other to catch missed bugs and security issues.
 
-#### 다중 언어 및 프레임워크 지원 (Multi-Language and Framework Support)
-- **언어별 최적화**: Java Spring Boot, React.js, Python Django, Node.js Express 등 각 언어와 프레임워크의 고유한 패턴과 관례를 정확히 반영한 코드 제안을 받을 수 있습니다. <br/>
-    **Language-Specific Optimization**: Receives code suggestions that accurately reflect unique patterns and conventions for each language and framework including Java Spring Boot, React.js, Python Django, Node.js Express.
+#### 실제 적용 사례 (Real-World Applications)
+- **기술 블로그 연재 자동화**: [leeblog.store](https://leeblog.store)의 시리즈 글 작성, 다이어그램(SVG) 생성, 검수, 게시까지의 파이프라인을 AI 에이전트와 함께 구축해 수백 편의 강의형 글을 운영하고 있습니다. <br/>
+    **Tech Blog Automation**: Built a pipeline with AI agents for writing, diagram (SVG) generation, review, and publishing of series posts on [leeblog.store](https://leeblog.store), now running hundreds of lecture-style posts.
 
-- **크로스 플랫폼 개발**: 웹, 모바일, 데스크톱 애플리케이션 개발 시 각 플랫폼에 특화된 코드 패턴과 라이브러리 사용법을 제안받아 효율적인 멀티 플랫폼 개발이 가능합니다. <br/>
-    **Cross-Platform Development**: Enables efficient multi-platform development by suggesting platform-specific code patterns and library usage for web, mobile, and desktop applications.
+- **인프라 운영 자동화**: Docker 기반 서비스 배포, HTTPS 인증서 갱신, 보안 모니터링, 정기 작업(cron) 스크립트를 에이전트와 함께 작성하고 유지보수합니다. <br/>
+    **Infrastructure Automation**: Writes and maintains Docker-based deployments, HTTPS certificate renewal, security monitoring, and scheduled (cron) scripts together with agents.
 
-#### 실제 적용 성과 (Real-World Application Results)
-- **디버깅 시간 단축**: 코드 오류 패턴 인식과 수정 제안으로 디버깅 시간을 30% 단축시켰습니다. <br/>
-    **Reduced Debugging Time**: Reduced debugging time by 30% through error pattern recognition and correction suggestions.
+- **RAG·LLM 실험**: 블로그 글을 수집해 검색하는 RAG 시스템과 LLM 파인튜닝·소스 분석 작업에 AI 에이전트를 활용해 실험 주기를 크게 단축했습니다. <br/>
+    **RAG & LLM Experiments**: Used AI agents for a RAG system over blog content and for LLM fine-tuning and source analysis, greatly shortening experiment cycles.
 
-- **문서화 자동화**: 함수와 클래스에 대한 자동 주석 생성으로 코드 문서화 작업을 효율화했습니다. <br/>
-    **Documentation Automation**: Streamlined code documentation through automatic comment generation for functions and classes.
+- **이 프로필도 자동 갱신**: 위 블로그 연재 목록은 블로그 DB를 읽어 README를 갱신하는 스크립트가 30분마다 동기화합니다. 이 스크립트도 Claude Code로 만들었습니다. <br/>
+    **This Profile Updates Itself**: The blog series list above is synced every 30 minutes by a script that reads the blog DB and rewrites this README, also built with Claude Code.
 
 
 ---
