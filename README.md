@@ -2,12 +2,6 @@
 
 - Blog
    * **leeblog.store (메인 블로그)** : https://leeblog.store
-   * AI : https://leeyonghe.github.io/ai-blog
-   * Quant : https://leeyonghe.github.io/quant-blog
-   * Infra : https://leeyonghe.github.io/infra-blog
-   * Network : https://leeyonghe.github.io/network-blog
-   * English : https://leeyonghe.github.io/eng-blog
-   * Math : https://leeyonghe.github.io/math-blog
    
 - [블로그 연재 (Blog Series)](#블로그-연재-blog-series)
 - [최근소식 (Recent News)](#최근소식-recent-news)
