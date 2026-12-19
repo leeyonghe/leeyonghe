@@ -91,41 +91,23 @@ A total of **358 posts** across **19 series**.
 
 ### 소개 (About Me)
 
-I have been working as a developer for the past 19 years, specializing in full-stack development and system architecture.  
-저는 지난 19년 동안 풀스택 개발 및 시스템 아키텍처 전문가로 일해왔습니다.  
+20년 이상 풀스택 개발과 시스템 아키텍처를 해 온 개발자입니다.  
+I'm a developer with 20+ years of experience in full-stack development and system architecture.
 
-One of the key strengths I bring to the table is my deep understanding of different programming languages and technologies.  
-제가 가진 주요 강점 중 하나는 다양한 프로그래밍 언어와 기술에 대한 깊은 이해입니다.  
+**제조 IT 도메인** — MES, FEMS, CMMS, WMS 등 공장과 물류 현장의 시스템을 설계하고 개발해 왔습니다. 현장 데이터 수집부터 백엔드, 대시보드, 클라우드 인프라까지 전 구간을 다룹니다.  
+**Manufacturing IT** — Designed and built shop-floor and logistics systems such as MES, FEMS, CMMS, and WMS, covering everything from field data collection to backend, dashboards, and cloud infrastructure.
 
-I have worked on projects using languages such as Java, C++, and Python, and have experience with frameworks such as React.js and Next.js
-저는 Java, C++, Python과 같은 언어를 사용한 프로젝트를 진행했으며, React.js와 Next.js와 같은 프레임워크 경험도 보유하고 있습니다.  
+**AI·LLM** — 요즘은 LLM을 실제 서비스와 업무에 붙이는 일에 집중하고 있습니다. RAG, LangGraph 기반 에이전트, LiteLLM 게이트웨이, LLM 파인튜닝, 오픈소스 모델(Qwen3) 소스 분석을 직접 해 보며 정리하고 있습니다.  
+**AI & LLM** — Currently focused on bringing LLMs into real services and workflows: RAG, LangGraph agents, LiteLLM gateways, LLM fine-tuning, and source-level analysis of open models such as Qwen3.
 
-This diverse skill set enables me to adapt quickly to new technologies and solve complex problems efficiently.  
-이러한 다양한 기술 스택은 제가 새로운 기술에 빠르게 적응하고 복잡한 문제를 효율적으로 해결할 수 있게 합니다.  
+**클라우드·네트워크·인프라** — AWS(Transit Gateway 포함), Zadara Cloud, 쿠버네티스, 네트워크 구조 설계와 하드웨어까지 인프라 전반을 다룹니다. 블로그와 서비스들도 Docker 기반으로 직접 구축하고 운영합니다.  
+**Cloud, Network & Infra** — Work across AWS (including Transit Gateway), Zadara Cloud, Kubernetes, and network architecture and hardware. I build and run my own blog and services on Docker.
 
-In addition to my technical skills, I am a highly analytical and detail-oriented individual.  
-기술적 역량 외에도, 저는 분석적이고 세부적인 부분에 주의를 기울이는 사람입니다.  
+**AI 에이전트와 함께 일하기** — Claude Code와 Codex를 개발, 문서화, 인프라 운영에 일상적으로 활용해 혼자서도 팀 단위의 결과물을 내는 방식을 실험하고 있습니다.  
+**Working with AI Agents** — Use Claude Code and Codex daily for development, documentation, and operations, exploring how one engineer can deliver team-scale output.
 
-I have a strong ability to analyze requirements, design robust solutions, and write clean and maintainable code.  
-요구사항을 분석하고, 견고한 솔루션을 설계하며, 깔끔하고 유지보수 가능한 코드를 작성하는 데 강한 능력을 가지고 있습니다.  
-
-I take pride in my ability to deliver high-quality software that meets the needs of users and exceeds expectations.  
-사용자의 요구를 충족하고 기대를 초과하는 고품질 소프트웨어를 제공하는 데 자부심을 느낍니다.  
-
-Throughout my career, I have had the opportunity to work in various challenging projects, both individually and as part of a team.  
-경력 동안, 저는 개인적으로 그리고 팀의 일원으로서 다양한 도전적인 프로젝트를 수행할 기회를 가졌습니다.  
-
-This has sharpened my collaboration and communication skills, allowing me to effectively collaborate with cross-functional teams and stakeholders.  
-이 경험은 저의 협업 및 커뮤니케이션 능력을 향상시켜, 다양한 기능 팀 및 이해관계자들과 효과적으로 협력할 수 있게 했습니다.  
-
-I thrive in fast-paced environments and have a proven track record of meeting tight deadlines while maintaining the highest standards of quality.  
-저는 빠르게 변화하는 환경에서 뛰어난 성과를 내며, 높은 품질 기준을 유지하면서도 촉박한 마감 기한을 준수한 입증된 경력을 가지고 있습니다.  
-
-I am a lifelong learner and continuously stay updated with the latest industry trends and advancements.  
-저는 평생 배움의 자세로 최신 업계 동향과 발전을 지속적으로 업데이트하고 있습니다.  
-
-I believe in the importance of staying curious and exploring new technologies to stay at the forefront of the ever-evolving field of software development.  
-저는 호기심을 유지하고 새로운 기술을 탐구하는 것이 끊임없이 변화하는 소프트웨어 개발 분야에서 앞서 나가는 데 중요하다고 믿습니다.  
+**꾸준한 학습과 공유** — 배운 것은 [leeblog.store](https://leeblog.store)에 시리즈로 정리합니다. AI, 클라우드, 네트워크, 보안(CISSP), 데이터 엔지니어링(Databricks), 프로젝트 관리(PMP), 수학, 전기까지 폭넓게 다룹니다.  
+**Learning in Public** — I organize what I learn into series on [leeblog.store](https://leeblog.store), spanning AI, cloud, networking, security (CISSP), data engineering (Databricks), project management (PMP), math, and electrical engineering.
 
 ---
 
