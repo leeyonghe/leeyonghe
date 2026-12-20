@@ -17,8 +17,8 @@
 Posts published on [leeblog.store](https://leeblog.store), updated automatically.
 
 <!-- LEEBLOG:START -->
-총 **358편**의 글이 **19개 시리즈**로 연재되어 있습니다.  
-A total of **358 posts** across **19 series**.
+총 **368편**의 글이 **20개 시리즈**로 연재되어 있습니다.  
+A total of **368 posts** across **20 series**.
 
 #### 최근 글 (Latest Posts)
 
@@ -37,6 +37,7 @@ A total of **358 posts** across **19 series**.
 | [KLinux 배포판 만들기](https://leeblog.store/category/klinux-%EB%B0%B0%ED%8F%AC%ED%8C%90-%EB%A7%8C%EB%93%A4%EA%B8%B0/) | 12 | [KLinux 배포판 만들기 12강](https://leeblog.store/post/359/) (2026-12-15) |
 | [EVO-X2](https://leeblog.store/category/evo-x2/) | 10 | [EVO-X2 10강](https://leeblog.store/post/309/) (2026-12-10) |
 | [쿠버네티스](https://leeblog.store/category/%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4/) | 18 | [쿠버네티스 18강](https://leeblog.store/post/327/) (2026-12-06) |
+| [PCB 설계·생산](https://leeblog.store/category/pcb-%EC%84%A4%EA%B3%84%EC%83%9D%EC%82%B0/) | 10 | [PCB 설계·생산 10강](https://leeblog.store/post/371/) (2026-12-04) |
 | [CISSP](https://leeblog.store/category/cissp/) | 34 | [CISSP 34강](https://leeblog.store/post/304/) (2026-12-02) |
 | [LangGraph](https://leeblog.store/category/langgraph/) | 12 | [LangGraph 12강](https://leeblog.store/post/258/) (2026-08-02) |
 | [LiteLLM](https://leeblog.store/category/litellm/) | 12 | [LiteLLM 12강](https://leeblog.store/post/246/) (2026-07-29) |
