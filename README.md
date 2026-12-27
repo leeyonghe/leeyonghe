@@ -17,21 +17,22 @@
 Posts published on [leeblog.store](https://leeblog.store), updated automatically.
 
 <!-- LEEBLOG:START -->
-총 **401편**의 글이 **23개 시리즈**로 연재되어 있습니다.  
-A total of **401 posts** across **23 series**.
+총 **411편**의 글이 **24개 시리즈**로 연재되어 있습니다.  
+A total of **411 posts** across **24 series**.
 
 #### 최근 글 (Latest Posts)
 
-- 2026-12-27 · [Terraform과 IaC 10강](https://leeblog.store/post/404/)
-- 2026-12-27 · [Terraform과 IaC 9강](https://leeblog.store/post/403/)
-- 2026-12-27 · [Terraform과 IaC 8강](https://leeblog.store/post/402/)
-- 2026-12-27 · [Terraform과 IaC 7강](https://leeblog.store/post/401/)
-- 2026-12-27 · [Terraform과 IaC 6강](https://leeblog.store/post/400/)
+- 2026-12-27 · [Ansible 자동화 10강](https://leeblog.store/post/414/)
+- 2026-12-27 · [Ansible 자동화 9강](https://leeblog.store/post/413/)
+- 2026-12-27 · [Ansible 자동화 8강](https://leeblog.store/post/412/)
+- 2026-12-27 · [Ansible 자동화 7강](https://leeblog.store/post/411/)
+- 2026-12-27 · [Ansible 자동화 6강](https://leeblog.store/post/410/)
 
 #### 시리즈 (Series)
 
 | 시리즈 (Series) | 글 수 (Posts) | 최근 글 (Latest) |
 | --- | :---: | --- |
+| [Ansible 자동화](https://leeblog.store/category/ansible-%EC%9E%90%EB%8F%99%ED%99%94/) | 10 | [Ansible 자동화 10강](https://leeblog.store/post/414/) (2026-12-27) |
 | [Terraform과 IaC](https://leeblog.store/category/terraform%EA%B3%BC-iac/) | 10 | [Terraform과 IaC 10강](https://leeblog.store/post/404/) (2026-12-27) |
 | [도커와 컨테이너](https://leeblog.store/category/%EB%8F%84%EC%BB%A4%EC%99%80-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88/) | 10 | [도커와 컨테이너 10강](https://leeblog.store/post/394/) (2026-12-27) |
 | [리눅스 시스템 관리](https://leeblog.store/category/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B4%80%EB%A6%AC/) | 10 | [리눅스 시스템 관리 10강](https://leeblog.store/post/384/) (2026-12-27) |
