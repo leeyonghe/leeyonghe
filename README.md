@@ -17,21 +17,22 @@
 Posts published on [leeblog.store](https://leeblog.store), updated automatically.
 
 <!-- LEEBLOG:START -->
-총 **371편**의 글이 **20개 시리즈**로 연재되어 있습니다.  
-A total of **371 posts** across **20 series**.
+총 **372편**의 글이 **21개 시리즈**로 연재되어 있습니다.  
+A total of **372 posts** across **21 series**.
 
 #### 최근 글 (Latest Posts)
 
+- 2026-12-27 · [리눅스 시스템 관리 1강](https://leeblog.store/post/375/)
 - 2026-12-20 · [PCB 설계·생산 13강](https://leeblog.store/post/374/)
 - 2026-12-16 · [PCB 설계·생산 12강](https://leeblog.store/post/373/)
 - 2026-12-16 · [Qwen3 소스 분석 14강](https://leeblog.store/post/360/)
 - 2026-12-16 · [LLM 파인튜닝 8강](https://leeblog.store/post/361/)
-- 2026-12-15 · [KLinux 배포판 만들기 12강](https://leeblog.store/post/359/)
 
 #### 시리즈 (Series)
 
 | 시리즈 (Series) | 글 수 (Posts) | 최근 글 (Latest) |
 | --- | :---: | --- |
+| [리눅스 시스템 관리](https://leeblog.store/category/%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B4%80%EB%A6%AC/) | 1 | [리눅스 시스템 관리 1강](https://leeblog.store/post/375/) (2026-12-27) |
 | [PCB 설계·생산](https://leeblog.store/category/pcb-%EC%84%A4%EA%B3%84%EC%83%9D%EC%82%B0/) | 13 | [PCB 설계·생산 13강](https://leeblog.store/post/374/) (2026-12-20) |
 | [Qwen3 소스 분석](https://leeblog.store/category/qwen3-%EC%86%8C%EC%8A%A4-%EB%B6%84%EC%84%9D/) | 14 | [Qwen3 소스 분석 14강](https://leeblog.store/post/360/) (2026-12-16) |
 | [LLM 파인튜닝](https://leeblog.store/category/llm-%ED%8C%8C%EC%9D%B8%ED%8A%9C%EB%8B%9D/) | 8 | [LLM 파인튜닝 8강](https://leeblog.store/post/361/) (2026-12-16) |
