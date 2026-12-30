@@ -17,21 +17,25 @@
 Posts published on [leeblog.store](https://leeblog.store), updated automatically.
 
 <!-- LEEBLOG:START -->
-총 **411편**의 글이 **24개 시리즈**로 연재되어 있습니다.  
-A total of **411 posts** across **24 series**.
+총 **450편**의 글이 **28개 시리즈**로 연재되어 있습니다.  
+A total of **450 posts** across **28 series**.
 
 #### 최근 글 (Latest Posts)
 
-- 2026-12-27 · [Ansible 자동화 10강](https://leeblog.store/post/414/)
-- 2026-12-27 · [Ansible 자동화 9강](https://leeblog.store/post/413/)
-- 2026-12-27 · [Ansible 자동화 8강](https://leeblog.store/post/412/)
-- 2026-12-27 · [Ansible 자동화 7강](https://leeblog.store/post/411/)
-- 2026-12-27 · [Ansible 자동화 6강](https://leeblog.store/post/410/)
+- 2026-12-30 · [소프트웨어 아키텍처 10강](https://leeblog.store/post/453/)
+- 2026-12-30 · [소프트웨어 아키텍처 9강](https://leeblog.store/post/452/)
+- 2026-12-30 · [소프트웨어 아키텍처 8강](https://leeblog.store/post/451/)
+- 2026-12-30 · [소프트웨어 아키텍처 7강](https://leeblog.store/post/450/)
+- 2026-12-30 · [관측성: 메트릭·로그·트레이스 10강](https://leeblog.store/post/443/)
 
 #### 시리즈 (Series)
 
 | 시리즈 (Series) | 글 수 (Posts) | 최근 글 (Latest) |
 | --- | :---: | --- |
+| [소프트웨어 아키텍처](https://leeblog.store/category/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/) | 10 | [소프트웨어 아키텍처 10강](https://leeblog.store/post/453/) (2026-12-30) |
+| [관측성: 메트릭·로그·트레이스](https://leeblog.store/category/%EA%B4%80%EC%B8%A1%EC%84%B1-%EB%A9%94%ED%8A%B8%EB%A6%AD%EB%A1%9C%EA%B7%B8%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%8A%A4/) | 10 | [관측성: 메트릭·로그·트레이스 10강](https://leeblog.store/post/443/) (2026-12-30) |
+| [CI/CD와 GitOps](https://leeblog.store/category/cicd%EC%99%80-gitops/) | 10 | [CI/CD와 GitOps 10강](https://leeblog.store/post/433/) (2026-12-30) |
+| [Git 제대로 쓰기](https://leeblog.store/category/git-%EC%A0%9C%EB%8C%80%EB%A1%9C-%EC%93%B0%EA%B8%B0/) | 9 | [Git 제대로 쓰기 9강](https://leeblog.store/post/423/) (2026-12-30) |
 | [Ansible 자동화](https://leeblog.store/category/ansible-%EC%9E%90%EB%8F%99%ED%99%94/) | 10 | [Ansible 자동화 10강](https://leeblog.store/post/414/) (2026-12-27) |
 | [Terraform과 IaC](https://leeblog.store/category/terraform%EA%B3%BC-iac/) | 10 | [Terraform과 IaC 10강](https://leeblog.store/post/404/) (2026-12-27) |
 | [도커와 컨테이너](https://leeblog.store/category/%EB%8F%84%EC%BB%A4%EC%99%80-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88/) | 10 | [도커와 컨테이너 10강](https://leeblog.store/post/394/) (2026-12-27) |
