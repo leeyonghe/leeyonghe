@@ -17,21 +17,28 @@
 Posts published on [leeblog.store](https://leeblog.store), updated automatically.
 
 <!-- LEEBLOG:START -->
-총 **450편**의 글이 **28개 시리즈**로 연재되어 있습니다.  
-A total of **450 posts** across **28 series**.
+총 **520편**의 글이 **35개 시리즈**로 연재되어 있습니다.  
+A total of **520 posts** across **35 series**.
 
 #### 최근 글 (Latest Posts)
 
-- 2026-12-30 · [소프트웨어 아키텍처 10강](https://leeblog.store/post/453/)
-- 2026-12-30 · [소프트웨어 아키텍처 9강](https://leeblog.store/post/452/)
-- 2026-12-30 · [소프트웨어 아키텍처 8강](https://leeblog.store/post/451/)
-- 2026-12-30 · [소프트웨어 아키텍처 7강](https://leeblog.store/post/450/)
-- 2026-12-30 · [관측성: 메트릭·로그·트레이스 10강](https://leeblog.store/post/443/)
+- 2026-12-30 · [파이썬 깊이 보기 10강](https://leeblog.store/post/523/)
+- 2026-12-30 · [자료구조와 알고리즘 10강](https://leeblog.store/post/513/)
+- 2026-12-30 · [소프트웨어 테스트 10강](https://leeblog.store/post/503/)
+- 2026-12-30 · [파이썬 깊이 보기 9강](https://leeblog.store/post/522/)
+- 2026-12-30 · [자료구조와 알고리즘 9강](https://leeblog.store/post/512/)
 
 #### 시리즈 (Series)
 
 | 시리즈 (Series) | 글 수 (Posts) | 최근 글 (Latest) |
 | --- | :---: | --- |
+| [파이썬 깊이 보기](https://leeblog.store/category/%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EA%B9%8A%EC%9D%B4-%EB%B3%B4%EA%B8%B0/) | 10 | [파이썬 깊이 보기 10강](https://leeblog.store/post/523/) (2026-12-30) |
+| [자료구조와 알고리즘](https://leeblog.store/category/%EC%9E%90%EB%A3%8C%EA%B5%AC%EC%A1%B0%EC%99%80-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98/) | 10 | [자료구조와 알고리즘 10강](https://leeblog.store/post/513/) (2026-12-30) |
+| [소프트웨어 테스트](https://leeblog.store/category/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%ED%85%8C%EC%8A%A4%ED%8A%B8/) | 10 | [소프트웨어 테스트 10강](https://leeblog.store/post/503/) (2026-12-30) |
+| [API 설계와 보안](https://leeblog.store/category/api-%EC%84%A4%EA%B3%84%EC%99%80-%EB%B3%B4%EC%95%88/) | 10 | [API 설계와 보안 10강](https://leeblog.store/post/493/) (2026-12-30) |
+| [클린 코드와 디자인 패턴](https://leeblog.store/category/%ED%81%B4%EB%A6%B0-%EC%BD%94%EB%93%9C%EC%99%80-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4/) | 10 | [클린 코드와 디자인 패턴 10강](https://leeblog.store/post/483/) (2026-12-30) |
+| [마이크로서비스](https://leeblog.store/category/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%84%9C%EB%B9%84%EC%8A%A4/) | 10 | [마이크로서비스 10강](https://leeblog.store/post/473/) (2026-12-30) |
+| [시스템 설계와 분산 시스템](https://leeblog.store/category/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%84%A4%EA%B3%84%EC%99%80-%EB%B6%84%EC%82%B0-%EC%8B%9C%EC%8A%A4%ED%85%9C/) | 10 | [시스템 설계와 분산 시스템 10강](https://leeblog.store/post/463/) (2026-12-30) |
 | [소프트웨어 아키텍처](https://leeblog.store/category/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98/) | 10 | [소프트웨어 아키텍처 10강](https://leeblog.store/post/453/) (2026-12-30) |
 | [관측성: 메트릭·로그·트레이스](https://leeblog.store/category/%EA%B4%80%EC%B8%A1%EC%84%B1-%EB%A9%94%ED%8A%B8%EB%A6%AD%EB%A1%9C%EA%B7%B8%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%8A%A4/) | 10 | [관측성: 메트릭·로그·트레이스 10강](https://leeblog.store/post/443/) (2026-12-30) |
 | [CI/CD와 GitOps](https://leeblog.store/category/cicd%EC%99%80-gitops/) | 10 | [CI/CD와 GitOps 10강](https://leeblog.store/post/433/) (2026-12-30) |
